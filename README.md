@@ -25,7 +25,8 @@ share a directory.
 
     python3 cp_headers.py [-v]
 
-The script expects kernel sources in `../kernel` and a host C
+The script expects kernel sources in `../kernel_platform` (`msm-kernel`
+and the techpacks in `modules/`) and a host C
 compiler to build `unifdef`.
 
 Set `UNIFDEF` to use an existing binary or `CC` to select a compiler.
@@ -41,7 +42,7 @@ Set `UNIFDEF` to use an existing binary or `CC` to select a compiler.
   header fails to install, `Android.bp` is left untouched.
 
 The log is written to
-`out/kernel-X.Y/cp_headers.log` under the Android tree root.
+`out/kernel-X.Y/logs/cp_headers.log` under the Android tree root.
 
 The script exits with code `1` if any errors occur.
 
